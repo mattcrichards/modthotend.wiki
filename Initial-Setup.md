@@ -16,4 +16,5 @@ To actually print the .gcode file that you create from Cura:
 2. Click "Settings"
 3. Click "Advanced Mode"
 4. Click "Print File"
+
 I hope that helps!
