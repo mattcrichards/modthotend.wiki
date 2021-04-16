@@ -1,3 +1,6 @@
+My journey began with THE CLOG:
+
+
 
 I began with research and found this:
 
