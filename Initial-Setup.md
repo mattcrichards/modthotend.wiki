@@ -9,7 +9,9 @@ That will get you all set up to create .gcode files, which you send send to your
 1. That site warns that the newest version will disable wifi on the device. I downloaded "newmatter_modt_win_v1.4.0.exe" so as to avoid this.
 2. During the installation process it will attempt to connect to New Matter to download firmware, which will fail. I closed the installer at this time and found that the application was installed and working correctly.
 3. On it's initial run the application could not find the printer. A reboot of my PC resolved this.
+
 To actually print the .gcode file that you create from Cura:
+
 1. Launch MOD-t Printer Utility
 2. Click "Settings"
 3. Click "Advanced Mode"
