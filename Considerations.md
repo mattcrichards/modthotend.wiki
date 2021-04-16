@@ -4,7 +4,7 @@ A few considerations:
 
 2. I used the pin connector from the New Matter hot end that I was replacing. I wasn’t sure that the 4-pin connectors I found online would latch to the carriage properly. I intend to solve that problem in a future iteration. I used the wiring diagram from here: https://imgur.com/gallery/ApFvX
 
-3. I did not include the thermal fuse. After a discussion with others, it was my assessment that it’s placement rendered it useless. I leave it to you to decide whether or not it’s necessary for your build. 
+3. I did not include the thermal fuse. After a discussion with others, it was my assessment that it’s placement rendered it useless. You can see [this thread](https://www.reddit.com/r/3Dprinting/comments/m86gei/thermal_fuse_hot_end/) for a discussion about that decision. I leave it to you to decide whether or not it’s necessary for your build. 
 
 4. I used two m6 nuts to secure the throat to the removable plate from the bottom of the carriage, as shown here: https://imgur.com/a/zuR3TS1
 
