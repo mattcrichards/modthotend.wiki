@@ -1,6 +1,6 @@
 My journey began with THE CLOG:
 
-
+![clog](https://github.com/mattcrichards/modthotend/blob/main/images/clog.jpg)
 
 I began with research and found this:
 
