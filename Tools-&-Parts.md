@@ -12,4 +12,4 @@ I used some tools and supplies:
 10. [Heater Block Silicon Cover](https://www.amazon.com/gp/product/B07Z6PVTYK/ref=ppx_yo_dt_b_asin_title_o02_s02?ie=UTF8&psc=1)
 
 Optional
-[Thermal Fuse](https://www.amazon.com/gp/product/B015675DA8/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)
+* [Thermal Fuse](https://www.amazon.com/gp/product/B015675DA8/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)
