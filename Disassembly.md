@@ -15,4 +15,6 @@ At that point you will remove what looks to be a ground connection by twisting o
 
 ![Ground](https://github.com/mattcrichards/modthotend/blob/main/images/ground.png)
 
-Then unscrew the remaining four screws from the bottom of the carriage to remove the plate to which the hot end is installed. 
+Then unscrew the remaining four screws from the bottom of the carriage to remove the plate to which the hot end is installed, shown here:
+
+![Plate Screws](https://github.com/mattcrichards/modthotend/blob/main/images/plate-screws.png)
