@@ -1,0 +1,21 @@
+You'll need a few characteristics to get this going:
+
+1. Determination
+2. Bravery
+3. That strange desire to keep this machine going...
+
+I used some tools and supplies:
+
+1. [Flush Cutters](https://www.amazon.com/gp/product/B00YGNGS5S/ref=ppx_yo_dt_b_asin_title_o05_s00?ie=UTF8&psc=1)
+2. [Crimpers](https://www.amazon.com/gp/product/B00YGNGS5S/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)
+3. [Screw Drivers](https://www.amazon.com/dp/B0189YWOIO/ref=redir_mobile_desktop?_encoding=UTF8&aaxitk=qWLXL8zAS1cxJN6HyVM8rg&hsa_cr_id=3778277780201&pd_rd_plhdr=t&pd_rd_r=a6e39949-b769-409d-9c92-d60baa4e984b&pd_rd_w=19qG8&pd_rd_wg=QR3OC&ref_=sbx_be_s_sparkle_mcd_asin_2_img)
+4. Adjustable Wrench
+5. [Butt Connectors](https://www.amazon.com/gp/product/B083QWQT8S/ref=ppx_yo_dt_b_asin_title_o05_s00?ie=UTF8&psc=1)
+6. [Heater Blocks, Throats & Nozzles](https://www.amazon.com/gp/product/B075K65GS8/ref=ppx_yo_dt_b_asin_title_o01_s01?ie=UTF8&psc=1)
+7. [Cartridge Heaters](https://www.amazon.com/gp/product/B078SQ4BPR/ref=ppx_yo_dt_b_asin_title_o01_s01?ie=UTF8&psc=1)
+8. [Thermistors](https://www.amazon.com/gp/product/B07V3R4VSB/ref=ppx_yo_dt_b_asin_title_o01_s02?ie=UTF8&psc=1)
+9. [Kapton Tape](https://www.amazon.com/gp/product/B07LFQ8XHX/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)
+10. [Heater Block Silicon Cover](https://www.amazon.com/gp/product/B07Z6PVTYK/ref=ppx_yo_dt_b_asin_title_o02_s02?ie=UTF8&psc=1)
+
+Optional
+[Thermal Fuse](https://www.amazon.com/gp/product/B015675DA8/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)
