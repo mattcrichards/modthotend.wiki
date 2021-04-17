@@ -2,7 +2,7 @@
 
 [Tools & Parts](https://github.com/mattcrichards/modthotend/wiki/Tools-&-Parts)
 
-[Disassembly](https://github.com/mattcrichards/modthotend/wiki/Disassembly)
+[Carriage Disassembly](https://github.com/mattcrichards/modthotend/wiki/Carriage-Disassembly)
 
 [Considerations](https://github.com/mattcrichards/modthotend/wiki/Considerations)
 
