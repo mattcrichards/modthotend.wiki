@@ -3,6 +3,22 @@ I got my MOD-t working by referencing a couple of different posts. Here's what w
 1. I assembled the printer, plugged it in via USB and powered it on
 2. I went [here](https://www.thingiverse.com/thing:1535333) and clicked "Download All Files"
 3. I then followed the steps on that page under "Install MOD-t in Cura 15.04.x"
+
+* Install MOD-t in Cura 15.04.x
+* Install latest version of Cura on the branch 15.04 from Ultimaker site.
+* Open Cura. The "add new machine widard" opens (or, if you didn't just installed Cura, just go to Machine -> Add new machine... to open the same dialog). Press Next, select other and press Next, select Custom, press Next and insert these data:
+* Machine name: MOD-t
+* Machine width X (mm): 155.4
+* Machine depth Y (mm): 104.6
+* Machine height Z (mm): 130
+* Nozzle size (mm): 0.4
+* Heated bed: NO
+* Bed center is 0,0,0 (RoStock): YES
+* Then press Finish
+* Now click on the File -> Open profile... menu and select the Cura_Profile_Backup_4.ini to load a base working profile, ready to be customized based on your needs.
+* Click on Start/End-GCode tab and verify that GCode present is the same as the files start_gcode.txt for start.code and end_gcode.txt for end.code. If not overwrite it with the content of those file with copy/paste.
+* Ok, you're ready to load the stl file, slice it experimenting different parameters and print it!
+
 4. You can download Cura 15.04.06 [here](https://community.ultimaker.com/topic/29229-legacy-cura-version-150406/)
 
 That will get you all set up to create .gcode files, which you send send to your MOD-t using New Matter's desktop app called "MOD-t Printer Utility". You can download the installer from [here](https://github.com/tripflex/MOD-t). Three notes:
