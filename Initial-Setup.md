@@ -1,4 +1,5 @@
-I got mine working by referencing a couple of different posts. Here's what worked for me on Win10 64bit.
+I got my MOD-t working by referencing a couple of different posts. Here's what worked for me on Win10 64bit.
+
 1. I assembled the printer, plugged it in via USB and powered it on
 2. I went [here](https://www.thingiverse.com/thing:1535333) and clicked "Download All Files"
 3. I then followed the steps on that page under "Install MOD-t in Cura 15.04.x"
