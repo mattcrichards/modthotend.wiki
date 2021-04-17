@@ -1,8 +1,8 @@
 I got my MOD-t working by referencing a couple of different reddit posts. Here's what worked for me on Win10 64bit.
 
 1. Assemble the printer, plug it in via USB and power it on
-2. Download the [slicer settings](https://github.com/mattcrichards/modthotend/blob/main/New_Matter_MOD-t_Cura_and_Slic3r_settings.zip) -  [original source](https://www.thingiverse.com/thing:1535333)
-3. Install [Cura 15.04.06](https://github.com/mattcrichards/modthotend/blob/main/Ultimaker_Cura-15.04.06.exe) - [source](https://community.ultimaker.com/topic/29229-legacy-cura-version-150406/)
+2. Download the [slicer settings](https://github.com/mattcrichards/modthotend/blob/main/New_Matter_MOD-t_Cura_and_Slic3r_settings.zip) ([source](https://www.thingiverse.com/thing:1535333))
+3. Install [Cura 15.04.06](https://github.com/mattcrichards/modthotend/blob/main/Ultimaker_Cura-15.04.06.exe) ([source](https://community.ultimaker.com/topic/29229-legacy-cura-version-150406/))
 4. Open Cura. The "add new machine widard" opens (or, if you didn't just installed Cura, just go to Machine -> Add new machine... to open the same dialog). Press Next, select other and press Next, select Custom, press Next and insert these data:
 * Machine name: MOD-t
 * Machine width X (mm): 155.4
