@@ -1,9 +1,3 @@
-You'll need a few characteristics to get this going:
-
-1. Determination
-2. Bravery
-3. That strange desire to keep this machine going...
-
 I used some tools and supplies:
 
 1. [Flush Cutters](https://www.amazon.com/gp/product/B00YGNGS5S/ref=ppx_yo_dt_b_asin_title_o05_s00?ie=UTF8&psc=1)
