@@ -22,7 +22,7 @@ Heater Block & Thermistor Installation
 A few notes:
 * Disregard the m6 nuts on the throat in the image above. We'll add those when we install the new hot end.
 * Also disregard the kapton tape I used to wrap the heater block. It pealed off when the hot end was heated. I opted to replace it with a [silicon cover](https://www.amazon.com/gp/product/B07Z6PVTYK/ref=ppx_yo_dt_b_asin_title_o02_s02?ie=UTF8&psc=1), in part to insulate the hot end to provide better temperature stability, but also to protect it from overly curious fingers.
-* I have seen it recommended that nozzles be installed while the heat block is hot. I suspect that's because the metal of the heat block expands when heated, and the idea is that you want to seat the nozzle in the expanded state to avoid a gap between the nozzle and throat when expanded. That being said, I did not do this and I have not observed any problem related thereto.
+* I have seen it recommended that nozzles be installed while the heater block is hot. I suspect that's because the metal of the heater block expands when heated, and the idea is that you want to seat the nozzle in the expanded state to avoid a gap between the nozzle and throat when expanded. That being said, I did not do this and I have not observed any problem related thereto.
 
 Connector Wiring
 ----------------
