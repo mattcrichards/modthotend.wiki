@@ -11,6 +11,8 @@ I used some tools and supplies:
 9. [Kapton Tape](https://www.amazon.com/gp/product/B07LFQ8XHX/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)
 10. [Heater Block Silicon Cover](https://www.amazon.com/gp/product/B07Z6PVTYK/ref=ppx_yo_dt_b_asin_title_o02_s02?ie=UTF8&psc=1)
 11. [Heat Gun](https://www.amazon.com/gp/product/B086WF5K89/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)
+12. [Rotary Tool](https://www.amazon.com/gp/product/B07FSBY9GV/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)
+13. [Calipers](https://www.amazon.com/gp/product/B000GSLKIW/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)
 
 Optional
 * [Thermal Fuse](https://www.amazon.com/gp/product/B015675DA8/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)
