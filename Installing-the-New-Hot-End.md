@@ -16,7 +16,7 @@ Total stack height - height of bottom bolt - thickness of plate = height of thro
 
 IMPORTANT NOTE: When using an off the shelf m6 nut above the plate, the height of the nut interfered with the placement of the extruder, which in turn messed with the feeding of filament into the throat and the reinstallation of the top plate. I used a rotary tool to file down one of the m6 nuts for use above the plate to about half it’s height so that the extruder could be installed properly. Alternatively you could try to find an m6 “jam nut” that is already thin (I couldn’t find one). I intend to source an off the shelf part for a [future iteration](https://github.com/mattcrichards/modthotend/wiki/Future-Improvements).
 
-To install the hot end
+To install the hot end:
 
 1. Thread the taller m6 nut 2/3 of the way down the throat
 2. Place the throat through the hole in the plate
@@ -25,4 +25,7 @@ To install the hot end
 5. Tighten the two nuts against the plate (do not over-tighten, as it can damage the throat)
 
 You should end up with this:
+
 ![Installed on Plate](https://github.com/mattcrichards/modthotend/blob/main/images/installed-plate.jpg)
+
+With the hot end installed on the bottom plate, you can [reassemble the carriage](https://github.com/mattcrichards/modthotend/wiki/Carriage-Reassembly). 
