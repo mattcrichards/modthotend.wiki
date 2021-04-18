@@ -2,7 +2,11 @@
 
 [Tools & Parts](https://github.com/mattcrichards/modthotend/wiki/Tools-&-Parts)
 
+[Building the New Hot End](https://github.com/mattcrichards/modthotend/wiki/Building-the-New-Hot-End)
+
 [Carriage Disassembly](https://github.com/mattcrichards/modthotend/wiki/Carriage-Disassembly)
+
+[Installing the New Hot End](https://github.com/mattcrichards/modthotend/wiki/Installing-the-New-Hot-End)
 
 [Considerations](https://github.com/mattcrichards/modthotend/wiki/Considerations)
 
