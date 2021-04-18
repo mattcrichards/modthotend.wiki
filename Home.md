@@ -2,7 +2,7 @@
 
 Being unable to resurrect my hot end, I began looking into how to build one. While there are many articles to be found on building hot ends generally, [this reddit post](https://www.reddit.com/r/newmatter/comments/85ezj8/upgrading_the_hotend_on_my_modt/) and [the guide to which it linked](https://imgur.com/gallery/ApFvX) was the only example I could find of someone doing so specifically for the MOD-t. This was super helpful, if a bit vague, and formed the basis for how I would proceed.
 
-The sidebar on the right has links to everything you need. 
+The sidebar on the right (down below if you're on mobile) has links to everything you need. 
 
 To get started, check out the [Tools & Parts](https://github.com/mattcrichards/modthotend/wiki/Tools-&-Parts) I used to get this done. Once you have what you need, [build up your new hot end](https://github.com/mattcrichards/modthotend/wiki/Building-the-New-Hot-End), [disassemble the carriage](https://github.com/mattcrichards/modthotend/wiki/Carriage-Disassembly), [install the new hot end](https://github.com/mattcrichards/modthotend/wiki/Installing-the-New-Hot-End) and put it all back together. 
 
