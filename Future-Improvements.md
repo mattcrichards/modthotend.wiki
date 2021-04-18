@@ -2,4 +2,6 @@
 
 2. Find a compatible 4 pin connector to use in lieu of reclaiming the one from the MOD-t. Once this is in place, butt connectors shouldn't be necessary unless installing the thermal fuse.
 
-3. Figuring out a better way to wrap up the cables
+3. Figuring out a better way to wrap up the cables. 
+
+4. Record cable lengths to avoid uncertainty about cuts. 
