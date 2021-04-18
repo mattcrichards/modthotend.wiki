@@ -10,7 +10,7 @@
 
 [Carriage Reassembly](https://github.com/mattcrichards/modthotend/wiki/Carriage-Reassembly)
 
-[Considerations](https://github.com/mattcrichards/modthotend/wiki/Considerations)
+[Thermal Fuse](https://github.com/mattcrichards/modthotend/wiki/Considerations)
 
 [Future Improvements](https://github.com/mattcrichards/modthotend/wiki/Future-Improvements)
 
