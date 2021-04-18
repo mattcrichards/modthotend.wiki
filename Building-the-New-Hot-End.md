@@ -27,7 +27,7 @@ A few notes:
 Connector Wiring
 ----------------
 
-By now you should be holding a mechanically complete hot end. What remains is to finish the wiring to hook it up to the four pin connector needed by the MOD-t. I salvaged the pin connector from the New Matter hot end that I was replacing. I wasn’t sure that the 4-pin connectors I found online would latch to the carriage properly. I intend to source the right part, build up another hot end and update this guide in a [future iteration](https://github.com/mattcrichards/modthotend/wiki/Future-Improvements). At that time, the butt connectors should no longer be necessary, unless you are including the thermal fuse, which I did not. 
+By now you should be holding a mechanically complete hot end. What remains is to wire it up to the 4-pin connector needed by the MOD-t. I salvaged the 4-pin connector from the New Matter hot end that I was replacing. I wasn’t sure that the 4-pin connectors I found online would latch to the carriage properly. I intend to source the right part, build up another hot end and update this guide in a [future iteration](https://github.com/mattcrichards/modthotend/wiki/Future-Improvements). At that time, the butt connectors should no longer be necessary, unless you are including the thermal fuse, which I did not. See [considerations](https://github.com/mattcrichards/modthotend/wiki/Considerations) for more info about the thermal fuse.
 
 1. Cut the four pin connector from the old hot end, leaving about 20mm of legacy wiring attached. 
 2. Depending on the heater cartridges and thermistors you have, you may also need to trim them down at this stage as well. 
