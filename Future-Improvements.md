@@ -5,3 +5,7 @@
 3. Figuring out a better way to wrap up the cables. 
 
 4. Record cable lengths to avoid uncertainty about cuts. 
+
+5. Produce more step-by-step photos.
+
+6. Better document the process by which the hot end mounting hardware is removed from the mounting plate.
