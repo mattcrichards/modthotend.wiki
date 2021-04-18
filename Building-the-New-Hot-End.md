@@ -24,9 +24,10 @@ A few notes:
 * Also disregard the kapton tape I used to wrap the heater block. It pealed off when the hot end was heated. I opted to replace it with a silicon cover, in part to insulate the hot end to provide better temperature stability, but also to protect it from overly curious fingers.
 * I have seen it recommended that nozzles be installed while the heat block is hot. I suspect that's because the metal of the heat block expands when heated, and the idea is that you want to seat the nozzle in the expanded state to avoid a gap between the nozzle and throat when expanded. That being said, I did not do this and I have not observed any problem related thereto.
 
+Connector Wiring
+----------------
 
-Misc
-----
+![Connector Wiring](https://github.com/mattcrichards/modthotend/blob/main/images/connector-wiring.png)
 
 I used the pin connector from the New Matter hot end that I was replacing. I wasn’t sure that the 4-pin connectors I found online would latch to the carriage properly. I intend to solve that problem in a future iteration. I used the wiring diagram from here: https://imgur.com/gallery/ApFvX
 
