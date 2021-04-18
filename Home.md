@@ -7,3 +7,5 @@ The sidebar on the right has links to everything you need.
 To get started, check out the [Tools & Parts](https://github.com/mattcrichards/modthotend/wiki/Tools-&-Parts) I used to get this done. Once you have what you need, [disassemble the carriage](https://github.com/mattcrichards/modthotend/wiki/Carriage-Disassembly), build up your new hot end, install it and reassemble the carriage. 
 
 Be sure to check out the [plans for how I intend to improve this](https://github.com/mattcrichards/modthotend/wiki/Future-Improvements), and some [important things to consider](https://github.com/mattcrichards/modthotend/wiki/Considerations). 
+
+Get in touch here or on Reddit (/u/previaegg) with any thoughts and/or feedback. I'd love to know what you think and I welcome any ideas for improving this. 
