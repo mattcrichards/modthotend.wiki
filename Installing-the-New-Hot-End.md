@@ -4,10 +4,11 @@ I used an adjustable wrench and flush cutters to remove the existing washers. Yo
 
 Once the hardware has been removed, you should have only the plate, through which you will pass the top of the new throat and then secure it with m6 nuts. 
 
-It was my determination that maintaining the same amount of throat above the plate was critical to insure that it mated properly with the extruder. My measurement was 8.71mm of throat height above the plate (not including the thickness of the plate). 
+It was my determination that maintaining the same amount of throat above the plate was critical to insure that it mated properly with the extruder. My measurement was 8.71mm of throat height above the plate. 
 
 ![Measurement](https://github.com/mattcrichards/modthotend/blob/main/images/measurement.png)
 Total stack height - height of bottom bolt - thickness of plate = height of throat above plate
+
 12.31 - 2.1 - 1.5 = 8.71
 
 I used two m6 nuts to secure the throat to the removable plate from the bottom of the carriage, as shown here: 
