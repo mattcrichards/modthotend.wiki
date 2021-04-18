@@ -3,7 +3,11 @@ Assembling the new hot end is not terribly difficult.
 Nozzle & Throat Installation
 ----------------------------
 
-If you got the [same part that I did](https://www.amazon.com/gp/product/B075K65GS8/ref=ppx_yo_dt_b_asin_title_o01_s01?ie=UTF8&psc=1), your heat blocks, throats and nozzles all came together, though not assembled. 
+If you got the [same part that I did](https://www.amazon.com/gp/product/B075K65GS8/ref=ppx_yo_dt_b_asin_title_o01_s01?ie=UTF8&psc=1), your heat blocks, throats and nozzles all came together, though not assembled. To assemble them:
+
+1. Grab a heat block and remove the 
+
+![Built Hot End](https://github.com/mattcrichards/modthotend/blob/main/images/built-hot-end.jpg)
 
 Misc
 ----
