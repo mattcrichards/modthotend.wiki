@@ -37,6 +37,8 @@ By now you should be holding a mechanically complete hot end. What remains is to
 
 ![Legacy Wiring Diagram](https://github.com/mattcrichards/modthotend/blob/main/images/legacy-wiring-diagram.jpeg)
 
+Note: The diagram above includes a thermal fuse, which I did not use. See [considerations](https://github.com/mattcrichards/modthotend/wiki/Considerations) for more info.
+
 ![Connector Wiring](https://github.com/mattcrichards/modthotend/blob/main/images/connector-wiring.png)
 
 
