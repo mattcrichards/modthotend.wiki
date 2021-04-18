@@ -1,12 +1,19 @@
-As with the previous steps, installing the new hot end it pretty easy. It was my determination that maintaining the same amount of throat above the plate was critical to insure that it mated properly with the extruder. My measurement was 8.71mm of throat height above the plate (not including the thickness of the plate). 
+As with the previous steps, installing the new hot end it pretty simple. The most difficult part is removing the hardware into which the old hot end threaded. 
+
+I used an adjustable wrench and flush cutters to remove the existing washers. You wont need them, so go ahead and cut them if that makes getting them off easier. From there, the remainder of the hardware should come off pretty easily. 
+
+Once the hardware has been removed, you should have only the plate, through which you will pass the top of the new throat and then secure it with m6 nuts. 
+
+It was my determination that maintaining the same amount of throat above the plate was critical to insure that it mated properly with the extruder. My measurement was 8.71mm of throat height above the plate (not including the thickness of the plate). 
 
 ![Measurement](https://github.com/mattcrichards/modthotend/blob/main/images/measurement.png)
+Total stack height - height of bottom bolt - thickness of plate = height of throat above plate
 12.31 - 2.1 - 1.5 = 8.71
 
 I used two m6 nuts to secure the throat to the removable plate from the bottom of the carriage, as shown here: 
 ![Installed on Plate](https://github.com/mattcrichards/modthotend/blob/main/images/installed-on-plate.png)
 
-Note that in the image above the throat is not in it's final position. There is too much throat above the plate. 
+Note that in the image above the throat is not in its final position. There is too much throat above the plate. 
 
 ![Starlock Washer](https://github.com/mattcrichards/modthotend/blob/main/images/starlock-washer.png)
 
