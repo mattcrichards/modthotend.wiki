@@ -31,7 +31,7 @@ By now you should be holding a mechanically complete hot end. What remains is to
 
 I salvaged the pin connector from the New Matter hot end that I was replacing. I wasn’t sure that the 4-pin connectors I found online would latch to the carriage properly. I intend to solve that problem in a [future iteration](https://github.com/mattcrichards/modthotend/wiki/Future-Improvements). 
 
-I used the wiring diagram from here: https://imgur.com/gallery/ApFvX
+I used the wiring diagram below ([source](https://imgur.com/gallery/ApFvX)):
 
 ![Legacy Wiring Diagram](https://github.com/mattcrichards/modthotend/blob/main/images/legacy-wiring-diagram.jpeg)
 
