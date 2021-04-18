@@ -14,8 +14,9 @@ Total stack height - height of bottom bolt - thickness of plate = height of thro
 I used two m6 nuts to secure the throat to the removable plate from the bottom of the carriage, as shown here: 
 ![Installed on Plate](https://github.com/mattcrichards/modthotend/blob/main/images/installed-plate.jpg)
 
-Note that in the image above the throat is not in its final position. There is too much throat above the plate. 
+When using an off the shelf m6 nut, the height of the top m6 nut interfered with the placement of the extruder. I used a Dremel to file it down to about half it’s height so that the extruder could be installed properly. Alternatively you could try to find an m6 “jam nut” that is already thin (I couldn’t find one). 
+
+In an attempt to reduce the height of the hardware above the plate, I attempted to use a starlock washer to secure the throat. This proved to be unreliable. 
 
 ![Starlock Washer](https://github.com/mattcrichards/modthotend/blob/main/images/starlock-washer.png)
 
-The height of the top m6 nut interfered with the placement of the extruder. I used a Dremel to file it down to about half it’s height so that the extruder could be installed properly. Alternatively you could try to find an m6 “jam nut” that is already thin (I couldn’t find one). 
