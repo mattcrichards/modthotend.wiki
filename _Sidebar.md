@@ -8,6 +8,8 @@
 
 [Installing the New Hot End](https://github.com/mattcrichards/modthotend/wiki/Installing-the-New-Hot-End)
 
+[Carriage Reassembly](https://github.com/mattcrichards/modthotend/wiki/Carriage-Reassembly)
+
 [Considerations](https://github.com/mattcrichards/modthotend/wiki/Considerations)
 
 [Future Improvements](https://github.com/mattcrichards/modthotend/wiki/Future-Improvements)
