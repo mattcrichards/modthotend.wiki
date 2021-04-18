@@ -1,17 +1,24 @@
-1. Find an off the shelf component to replace the upper m6 nut so that future builders don't need to file a nut down.
+M6 Nut Height
+-------------
 
-In an attempt to reduce the height of the hardware above the plate, I initially attempted to use a starlock washer to secure the throat. This proved to be unreliable as it didn't hold the throat in place securely enough. 
+Machining down an m6 nut is tedious and makes this process less accessible. I need to find an off the shelf component to replace the upper m6 nut so that future builders don't need to file a nut down. I initially attempted to use a starlock washer to secure the throat. This proved to be unreliable as it didn't hold the throat in place securely enough. 
 
 ![Starlock Washer](https://github.com/mattcrichards/modthotend/blob/main/images/starlock-washer.png)
 
-2. Find a compatible 4 pin connector to use in lieu of reclaiming the one from the MOD-t. Once this is in place, butt connectors shouldn't be necessary unless installing the thermal fuse.
+4-Pin Connector
+---------------
+I need to find a compatible 4 pin connector to use in lieu of reclaiming the one from the MOD-t. Once this is in place, butt connectors shouldn't be necessary unless installing the thermal fuse.
 
-3. Figuring out a better way to wrap up the cables. 
+Cable Wrap
+----------
+I need to figure out a better way to wrap up the cables. 
 
-4. Record cable lengths to avoid uncertainty about cuts. 
+Documentation Improvements
+--------------------------
+1. Record cable lengths to avoid uncertainty about cuts. 
 
-5. Produce more step-by-step photos.
+2. Produce more step-by-step photos.
 
-6. Better document the process by which the hot end mounting hardware is removed from the mounting plate.
+3. Better document the process by which the hot end mounting hardware is removed from the mounting plate.
 
-7 Take photos without kapton tape on the heater block. 
+4. Take photos without kapton tape on the heater block. 
