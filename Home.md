@@ -4,8 +4,8 @@ Being unable to resurrect my hot end, I began looking into how to build one. Whi
 
 The sidebar on the right (down below if you're on mobile) has links to everything you need. 
 
-To get started, check out the [Tools & Parts](https://github.com/mattcrichards/modthotend/wiki/Tools-&-Parts) I used to get this done. Once you have what you need, [build up your new hot end](https://github.com/mattcrichards/modthotend/wiki/Building-the-New-Hot-End), [disassemble the carriage](https://github.com/mattcrichards/modthotend/wiki/Carriage-Disassembly), [install the new hot end](https://github.com/mattcrichards/modthotend/wiki/Installing-the-New-Hot-End) and put it all back together. 
+To get started, check out the [Tools & Parts](https://github.com/mattcrichards/modthotend/wiki/Tools-&-Parts) I used to get this done. Once you have what you need, [build up your new hot end](https://github.com/mattcrichards/modthotend/wiki/Building-the-New-Hot-End), [disassemble the carriage](https://github.com/mattcrichards/modthotend/wiki/Carriage-Disassembly), [install the new hot end](https://github.com/mattcrichards/modthotend/wiki/Installing-the-New-Hot-End) and [put it all back together](https://github.com/mattcrichards/modthotend/wiki/Carriage-Reassembly). 
 
-Be sure to check out some [important things to consider](https://github.com/mattcrichards/modthotend/wiki/Considerations) and the [plans for how I intend to improve this](https://github.com/mattcrichards/modthotend/wiki/Future-Improvements). 
+Be sure to check out the note about the [thermal fuse](https://github.com/mattcrichards/modthotend/wiki/Thermal-Fuse) and the [plans for how I intend to improve this](https://github.com/mattcrichards/modthotend/wiki/Future-Improvements). 
 
 Get in touch here or on Reddit (/u/previaegg) with any thoughts and/or feedback. I'd love to know what you think and I welcome any ideas for improving this. 
