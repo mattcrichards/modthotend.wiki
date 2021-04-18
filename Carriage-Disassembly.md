@@ -19,4 +19,4 @@ Then unscrew the remaining four screws from the bottom of the carriage to remove
 
 ![Plate Screws](https://github.com/mattcrichards/modthotend/blob/main/images/plate-screws.png)
 
-You should now be holding the removable bottom plate to which we can [install the new hot end(https://github.com/mattcrichards/modthotend/wiki/Installing-the-New-Hot-End).
+You should now be holding the removable bottom plate to which we can [install the new hot end](https://github.com/mattcrichards/modthotend/wiki/Installing-the-New-Hot-End).
