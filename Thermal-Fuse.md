@@ -1,1 +1,3 @@
 The [original guide](https://imgur.com/gallery/ApFvX) that I referenced included the use of a thermal fuse, in line with the heater cartridge. I did not include the thermal fuse. After a [discussion with others](https://www.reddit.com/r/3Dprinting/comments/m86gei/thermal_fuse_hot_end/), it was my assessment that its placement rendered it useless, and that it needlessly increased complexity and introduced another point of potential failure. I leave it to you to decide whether or not it’s necessary for your build. 
+
+![Legacy Wiring Diagram](https://github.com/mattcrichards/modthotend/blob/main/images/legacy-wiring-diagram.jpeg)
