@@ -27,7 +27,7 @@ A few notes:
 Connector Wiring
 ----------------
 
-By now you should be holding a mechanically complete hot end. What remains is to wire it up to the 4-pin connector needed by the MOD-t. I salvaged the 4-pin connector from the New Matter hot end that I was replacing. I wasn’t sure that the 4-pin connectors I found online would latch to the carriage properly. I intend to source the right part, build up another hot end and update this guide in a [future iteration](https://github.com/mattcrichards/modthotend/wiki/Future-Improvements). At that time, the butt connectors should no longer be necessary, unless you are including the thermal fuse, which I did not. See [considerations](https://github.com/mattcrichards/modthotend/wiki/Considerations) for more info about the thermal fuse.
+By now you should be holding a mechanically complete hot end. What remains is to wire it up to the 4-pin connector needed by the MOD-t. I salvaged the 4-pin connector from the New Matter hot end that I was replacing. I wasn’t sure that the 4-pin connectors I found online would latch to the carriage properly. I intend to source the right part, build up another hot end and update this guide in a [future iteration](https://github.com/mattcrichards/modthotend/wiki/Future-Improvements). At that time, the butt connectors should no longer be necessary, unless you are including the thermal fuse, which I did not. [See here](https://github.com/mattcrichards/modthotend/wiki/Thermal-Fuse) for more info about the thermal fuse.
 
 1. Cut the four pin connector from the old hot end, leaving about 20mm of legacy wiring attached. 
 2. Depending on the heater cartridges and thermistors you have, you may also need to trim them down at this stage as well. Be mindful of how much length you will need when installing. 
@@ -39,7 +39,7 @@ By now you should be holding a mechanically complete hot end. What remains is to
 
 ![Legacy Wiring Diagram](https://github.com/mattcrichards/modthotend/blob/main/images/legacy-wiring-diagram.jpeg)
 
-Note: The diagram above includes a thermal fuse, which I did not use. See [considerations](https://github.com/mattcrichards/modthotend/wiki/Considerations) for more info.
+Note: The diagram above includes a thermal fuse, which I did not use. [See here](https://github.com/mattcrichards/modthotend/wiki/Thermal-Fuse) for more info.
 
 Having done this, you should be holding a complete hot end. Next up, we'll [disassemble the carriage](https://github.com/mattcrichards/modthotend/wiki/Carriage-Disassembly). 
 
