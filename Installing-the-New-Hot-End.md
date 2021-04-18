@@ -6,12 +6,13 @@ I used an adjustable wrench and flush cutters to remove the existing washers. Yo
 
 Installation
 ------------
-It was my determination that maintaining the same amount of throat above the plate was critical to insure that it mated properly with the extruder. My measurement was 8.71mm of throat height above the plate. 
+It was my determination that maintaining the same amount of throat above the plate was critical to insure that it mated properly with the extruder. My measurement was 8.71 mm of throat height above the plate. 
 
 ![Measurement](https://github.com/mattcrichards/modthotend/blob/main/images/measurement.png)
+
 Total stack height - height of bottom bolt - thickness of plate = height of throat above plate
 
-12.31 - 2.1 - 1.5 = 8.71
+12.31 mm - 2.1 mm - 1.5 mm = 8.71 mm
 
 IMPORTANT NOTE: When using an off the shelf m6 nut above the plate, the height of the nut interfered with the placement of the extruder, which in turn messed with the feeding of filament into the throat and the reinstallation of the top plate. I used a Dremel to file down one of the m6 nuts for use above the plate to about half it’s height so that the extruder could be installed properly. Alternatively you could try to find an m6 “jam nut” that is already thin (I couldn’t find one). I intend to source an off the shelf part for a [future iteration](https://github.com/mattcrichards/modthotend/wiki/Future-Improvements).
 
