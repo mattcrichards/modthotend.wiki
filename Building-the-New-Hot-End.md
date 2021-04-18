@@ -35,14 +35,11 @@ By now you should be holding a mechanically complete hot end. What remains is to
 4. I then used a heat gun to shrink the heat shrink that came on the butt connectors. 
 5. At this point you can bundle the wiring up and wrap it in kapton tape, or you can save that step for after installation if you are unsure of how much length you will need. 
 
+![Connector Wiring](https://github.com/mattcrichards/modthotend/blob/main/images/connector-wiring.png)
+
 ![Legacy Wiring Diagram](https://github.com/mattcrichards/modthotend/blob/main/images/legacy-wiring-diagram.jpeg)
 
 Note: The diagram above includes a thermal fuse, which I did not use. See [considerations](https://github.com/mattcrichards/modthotend/wiki/Considerations) for more info.
-
-![Connector Wiring](https://github.com/mattcrichards/modthotend/blob/main/images/connector-wiring.png)
-
-
-
 
 Having done this, you should be holding a complete hot end. Next up, we'll [disassemble the carriage](https://github.com/mattcrichards/modthotend/wiki/Carriage-Disassembly). 
 
