@@ -29,7 +29,13 @@ Connector Wiring
 
 By now you should be holding a mechanically complete hot end. What remains is to finish the wiring to hook it up to the four pin connector needed by the MOD-t. 
 
-I salvaged the pin connector from the New Matter hot end that I was replacing. I wasn’t sure that the 4-pin connectors I found online would latch to the carriage properly. I intend to solve that problem in a [future iteration](https://github.com/mattcrichards/modthotend/wiki/Future-Improvements). I used the wiring diagram from here: https://imgur.com/gallery/ApFvX
+I salvaged the pin connector from the New Matter hot end that I was replacing. I wasn’t sure that the 4-pin connectors I found online would latch to the carriage properly. I intend to solve that problem in a [future iteration](https://github.com/mattcrichards/modthotend/wiki/Future-Improvements). 
+
+I used the wiring diagram from here: https://imgur.com/gallery/ApFvX
+
+![Legacy Wiring Diagram](https://github.com/mattcrichards/modthotend/blob/main/images/legacy-wiring-diagram.jpeg)
+
+After cutting the four pin connector from the old hot end, leaving about 20mm of legacy wiring attached, I used 28 AWG butt connectors to crimp the new wiring to the legacy wires. I then used a heat gun to shrink the heat shrink that came on the butt connectors. 
 
 ![Connector Wiring](https://github.com/mattcrichards/modthotend/blob/main/images/connector-wiring.png)
 
