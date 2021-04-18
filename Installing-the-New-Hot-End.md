@@ -12,7 +12,7 @@ Total stack height - height of bottom bolt - thickness of plate = height of thro
 12.31 - 2.1 - 1.5 = 8.71
 
 I used two m6 nuts to secure the throat to the removable plate from the bottom of the carriage, as shown here: 
-![Installed on Plate](https://github.com/mattcrichards/modthotend/blob/main/images/installed-on-plate.png)
+![Installed on Plate](https://github.com/mattcrichards/modthotend/blob/main/images/installed-plate.png)
 
 Note that in the image above the throat is not in its final position. There is too much throat above the plate. 
 
