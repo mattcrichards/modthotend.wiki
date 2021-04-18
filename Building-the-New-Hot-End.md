@@ -3,16 +3,16 @@ Assembling the new hot end is not terribly difficult.
 Nozzle & Throat Installation
 ----------------------------
 
-If you got the [same part that I did](https://www.amazon.com/gp/product/B075K65GS8/ref=ppx_yo_dt_b_asin_title_o01_s01?ie=UTF8&psc=1), your heat blocks, throats and nozzles all came together, though not assembled. To assemble them:
+If you got the [same part that I did](https://www.amazon.com/gp/product/B075K65GS8/ref=ppx_yo_dt_b_asin_title_o01_s01?ie=UTF8&psc=1), your heater blocks, throats and nozzles all came together, though not assembled. To assemble them:
 
-1. Grab a throat. Typically the throat will have one sloped size and one flat side. The sloped side should face up, towards the extruder where the filament will enter the throat. The slopes are there to help guide the filament down into the throat. Thread a throat, flat side down, into the top of the heat block. 
-2. Then thread a nozzle into the bottom of the heat block.
-3. When you are installing the nozzle, make sure that it's meeting the throat within the heat block. If it does not, the gap that results will fill with melted filament and cause clogs. I intentionally threaded the throat down a bit too far, then screwed in the nozzle and confirmed that it "bottomed out" before the top edge of the nozzle reached the bottom edge of the heat block. I then backed the throat out a bit (one rotation or so) and threaded the nozzle in to meet it. I continued this process until the top edge of the nozzle reached the bottom edge of the heat block. This insures that the nozzle and throat are touching and there is no gap. 
+1. Grab a throat. Typically the throat will have one sloped size and one flat side. The sloped side should face up, towards the extruder where the filament will enter the throat. The slopes are there to help guide the filament down into the throat. Thread a throat, flat side down, into the top of the heater block. 
+2. Then thread a nozzle into the bottom of the heater block.
+3. When you are installing the nozzle, make sure that it's meeting the throat within the heater block. If it does not, the gap that results will fill with melted filament and cause clogs. I intentionally threaded the throat down a bit too far, then screwed in the nozzle and confirmed that it "bottomed out" before the top edge of the nozzle reached the bottom edge of the heater block. I then backed the throat out a bit (one rotation or so) and threaded the nozzle in to meet it. I continued this process until the top edge of the nozzle reached the bottom edge of the heater block. This insures that the nozzle and throat are touching and there is no gap. 
 
 Heater Block & Thermistor Installation
 --------------------------------------
 
-1. Remove the retaining screw from the heat block that is in line with the space for the heater cartridge (circled in white in the image below). 
+1. Remove the retaining screw from the heater block that is in line with the space for the heater cartridge (circled in white in the image below). 
 2. Slide the heater cartridge into the heater block (in the image below, my heater cartridge has the red shielded wires) then reinstall the retaining screw. Be careful not to over-tighten, as you can damage the heater cartridge. Just enough tension to keep it in place is fine, bearing in mind that you don't want it to come out, because that would be quite dangerous. 
 3. Next, loosen the retaining screw next to the small space for the thermistor in the back of the heater block. 
 4. Slide the thermistor all the way into the heater block, then place one of the thermistor wires under each side of the retainer screw, and gently tighten down the retaining screw to hold the wires in place. Again, be careful not to over-tighten, as you can damage the thermistor wiring, bearing in mind that you don't want it to come out, because that TOO would be quite dangerous. 
@@ -21,7 +21,7 @@ Heater Block & Thermistor Installation
 
 A few notes:
 * Disregard the m6 nuts on the throat in the image above. We'll add those when we install the new hot end.
-* Also disregard the kapton tape I used to wrap the heat block. It pealed off when the hot end was heated. I opted to replace it with a silicon cover, in part to insulate the hot end to provide better temperature stability, but also to protect it from overly curious fingers.
+* Also disregard the kapton tape I used to wrap the heater block. It pealed off when the hot end was heated. I opted to replace it with a silicon cover, in part to insulate the hot end to provide better temperature stability, but also to protect it from overly curious fingers.
 * I have seen it recommended that nozzles be installed while the heat block is hot. I suspect that's because the metal of the heat block expands when heated, and the idea is that you want to seat the nozzle in the expanded state to avoid a gap between the nozzle and throat when expanded. That being said, I did not do this and I have not observed any problem related thereto.
 
 
