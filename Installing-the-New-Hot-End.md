@@ -4,8 +4,6 @@ Remove Existing Hardware
 ------------------------
 I used an adjustable wrench and flush cutters to remove the existing washers. You wont need them, so go ahead and cut them if that makes getting them off easier. From there, the remainder of the hardware should come off pretty easily. 
 
-Once the hardware has been removed, you should have only the plate, through which you will pass the top of the new throat and then secure it with m6 nuts. 
-
 Installation
 ------------
 It was my determination that maintaining the same amount of throat above the plate was critical to insure that it mated properly with the extruder. My measurement was 8.71mm of throat height above the plate. 
