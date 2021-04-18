@@ -1,4 +1,4 @@
-Assembling the new hot end is not terribly difficult.
+Assembling the new hot end is not terribly difficult. You'll first install the throat and nozzle into the heater block, then install the thermistor and heater cartridge, and finally wire up the four pin connector. 
 
 Nozzle & Throat Installation
 ----------------------------
