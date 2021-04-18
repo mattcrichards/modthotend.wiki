@@ -14,7 +14,7 @@ Heater Block & Thermistor Installation
 
 1. Loosen the retaining screw on the heater block that is in line with the space for the heater cartridge (circled in white in the image below). 
 2. Slide the heater cartridge into the heater block (in the image below, my heater cartridge has the red shielded wires) then tighten the retaining screw. Be careful not to over-tighten, as you can damage the heater cartridge. Just enough tension to keep it in place is fine, bearing in mind that you don't want it to come out, because that would be quite dangerous. 
-3. Next, loosen the retaining screw next to the small space for the thermistor in the back of the heater block. 
+3. Next, loosen the retaining screw next to the small space for the thermistor in the back of the heater block (circled in blue in the image below). 
 4. Slide the thermistor all the way into the heater block, then place one of the thermistor wires under each side of the retainer screw, and gently tighten down the retaining screw to hold the wires in place. Again, be careful not to over-tighten, as you can damage the thermistor wiring, bearing in mind that you don't want it to come out, because that too would be quite dangerous. 
 
 ![Built Hot End](https://github.com/mattcrichards/modthotend/blob/main/images/built-hot-end.jpg)
