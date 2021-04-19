@@ -31,7 +31,7 @@ By now you should be holding a mechanically complete hot end. What remains is to
 
 1. Cut the four pin connector from the old hot end, leaving about 20mm of legacy wiring attached. 
 2. Depending on the heater cartridges and thermistors you have, you may also need to trim them down at this stage as well. Be mindful of how much length you will need when installing. 
-3. Strip the ends of the eight wires, then use [28 AWG butt connectors](https://www.amazon.com/gp/product/B083QWQT8S/ref=ppx_yo_dt_b_asin_title_o05_s00?ie=UTF8&psc=1) to crimp the new wiring to the legacy wires. As you can see in the wiring diagram below ([source](https://imgur.com/gallery/ApFvX)), the heater cartridge is wired up to the two middle positions on the connector, while the thermistor uses the outer two positions. There is not, to my knowledge, polarity for either.  
+3. Strip the ends of the eight wires, then use [26 AWG butt connectors](https://www.amazon.com/gp/product/B083QWQT8S/ref=ppx_yo_dt_b_asin_title_o05_s00?ie=UTF8&psc=1) to crimp the new wiring to the legacy wires. As you can see in the wiring diagram below ([source](https://imgur.com/gallery/ApFvX)), the heater cartridge is wired up to the two middle positions on the connector, while the thermistor uses the outer two positions. There is not, to my knowledge, polarity for either.  
 4. I then used a heat gun to shrink the heat shrink that came on the butt connectors. 
 5. At this point you can bundle the wiring up and wrap it in kapton tape, or you can save that step for after installation if you are unsure of how much length you will need. 
 
