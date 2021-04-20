@@ -9,11 +9,18 @@ Machining down an m6 nut is tedious and makes this process less accessible. I ne
 ---------------
 I need to find a compatible 4 pin connector to use in lieu of reclaiming the one from the MOD-t. Once this is in place, butt connectors shouldn't be necessary unless installing the thermal fuse.
 
+The part has 6471 stamped on it. I suspect it's a Molex KK 254 6471 series, 4 circuit crimp housing (part number 22012275) with KK 254 crimp terminals. Unfortunately, it looks like that series has been discontinued ("New Business Not Supported"). There are other KK 256 crimp housings with different series numbers though. 
+
+This KK 256 Series 2695 (part number 22013047) could be a replacement: https://www.molex.com/molex/products/part-detail/crimp_housings/0022013047
+
+I have reached out to Molex to inquire about a current generation replacement. 
+
 Some options:
 
 * Dupont connectors don't fit
 * XH connectors may fit with some shaving
-* This looks to be the part: https://www.ebay.com/itm/Genuine-Molex-KK-254-KIT-4-POS-Wire-to-Board-2-54mm-0-1-pitch-22-30-AWG-/133264086720?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5337614275&customid=&toolid=10001
+* This looks to be close, but not quite it: https://www.ebay.com/itm/Genuine-Molex-KK-254-KIT-4-POS-Wire-to-Board-2-54mm-0-1-pitch-22-30-AWG-/133264086720?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5337614275&customid=&toolid=10001
+* This looks to be it, but it's on eBay, from the UK, and is expensive: https://www.ebay.co.uk/itm/Molex-KK-254-6471-2-54mm-Pitch-4-Way-1-Row-Female-Connector-Housing/123255816090
 
 Cable Wrap
 ----------
