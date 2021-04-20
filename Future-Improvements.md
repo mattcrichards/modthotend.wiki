@@ -15,7 +15,7 @@ This KK 256 Series 2695 ([part number 22013047](https://www.molex.com/molex/prod
 
 It looks to be used with [KK 254 crimp terminals](https://www.molex.com/molex/search/partSearch?pQuery=&sType=s&query=2759).
 
-I have reached out to Molex to inquire about a current generation replacement. 
+I have reached out to Molex to inquire about a current generation replacement. Molex has confirmed that "Unfortunately this part is obsolete without replacement."
 
 Some options:
 
