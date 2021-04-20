@@ -11,13 +11,11 @@ I need to find a compatible 4 pin connector to use in lieu of reclaiming the one
 
 The part has 6471 stamped on it. I suspect it's a Molex KK 254 6471 series, 4 circuit crimp housing ([part number 22012275](https://www.molex.com/molex/products/part-detail/molex_parts/0022012275)). Unfortunately, it looks like that series has been discontinued ("New Business Not Supported"). There are other KK 256 crimp housings with different series numbers though. 
 
-This KK 256 Series 2695 ([part number 22013047](https://www.molex.com/molex/products/part-detail/crimp_housings/0022013047)) could be a replacement.
-
-It looks to be used with [KK 254 crimp terminals](https://www.molex.com/molex/search/partSearch?pQuery=&sType=s&query=2759).
+This KK 256 Series 2695 ([part number 22013047](https://www.molex.com/molex/products/part-detail/crimp_housings/0022013047)) could be a replacement. It looks to be used with [KK 254 crimp terminals](https://www.molex.com/molex/search/partSearch?pQuery=&sType=s&query=2759).
 
 I have reached out to Molex to inquire about a current generation replacement. Molex has confirmed that "Unfortunately this part is obsolete without replacement."
 
-Some options:
+Some of what has been looked at:
 
 * Dupont connectors don't fit
 * XH connectors may fit with some shaving
