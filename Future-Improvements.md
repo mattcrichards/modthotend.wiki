@@ -9,11 +9,15 @@ Machining down an m6 nut is tedious and makes this process less accessible. I ne
 ---------------
 I need to find a compatible 4 pin connector to use in lieu of reclaiming the one from the MOD-t. Once this is in place, butt connectors shouldn't be necessary unless installing the thermal fuse.
 
-The part has 6471 stamped on it. I suspect it's a Molex KK 254 6471 series, 4 circuit crimp housing ([part number 22012275](https://www.molex.com/molex/products/part-detail/molex_parts/0022012275)). Unfortunately, it looks like that series has been discontinued ("New Business Not Supported"). There are other KK 256 crimp housings with different series numbers though. 
+The part has 6471 stamped on it. I suspect it's a Molex KK 254 6471 series, 4 circuit crimp housing ([part number 22012275](https://www.molex.com/molex/products/part-detail/molex_parts/0022012275)). Unfortunately, it looks like that series has been discontinued ("New Business Not Supported"). Molex has confirmed that "Unfortunately this part is obsolete without replacement."
 
-This KK 256 Series 2695 ([part number 22013047](https://www.molex.com/molex/products/part-detail/crimp_housings/0022013047)) could be a replacement. It looks to be used with [KK 254 crimp terminals](https://www.molex.com/molex/search/partSearch?pQuery=&sType=s&query=2759).
+Molex confirms that either of these two parts will work: [022012047](https://www.molex.com/molex/products/part-detail/crimp_housings/0022012047) or [22012041](https://www.molex.com/molex/products/part-detail/crimp_housings/0022012041). [022012047](https://www.molex.com/molex/products/part-detail/crimp_housings/0022012047) has a "friction ramp" which will help the connector stay in place, so I have selected this to try first. 
 
-I have reached out to Molex to inquire about a current generation replacement. Molex has confirmed that "Unfortunately this part is obsolete without replacement."
+From their product pages, it looks like we need [these](https://www.molex.com/molex/products/part-detail/crimp_terminals/0008500113) crimp housings (Molex Part 08500113). 
+
+These parts are available from a wide variety of retailers online, with varying shipping fees. I have purchased them from Mouser, as I trust them and their shipping was reasonable. 
+
+I will update the docs when I have implemented these parts. 
 
 Some of what has been looked at:
 
