@@ -17,8 +17,8 @@ I have reached out to Molex to inquire about a current generation replacement. M
 
 Some of what has been looked at:
 
-* Dupont connectors don't fit
-* XH connectors may fit with some shaving
+* Dupont connectors don't fit - not tall enough
+* XH connectors don't fit - too short
 * [This looks to be close](https://www.ebay.com/itm/Genuine-Molex-KK-254-KIT-4-POS-Wire-to-Board-2-54mm-0-1-pitch-22-30-AWG-/133264086720?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5337614275&customid=&toolid=10001), but not quite it. There are uncentered "rails" on the top of the housing that dont work, as shown on the [Molex product page](https://www.molex.com/molex/products/part-detail/crimp_housings/0470541000). You can see in the eBay picts, the vertical headers have a white tab behind three of the four pins which aligns with the uncentered "rails" on the housing. From the ebay seller: Crimp Terminals: 08-55-0102 / Housing with Polarization Rib, 4-Pin: 47054-1000 / Vertical Header, with Friction Lock, 4 Circuits: 47053-1000
 * [This might be it](https://www.ebay.co.uk/itm/Molex-KK-254-6471-2-54mm-Pitch-4-Way-1-Row-Female-Connector-Housing/123255816090), but it's on eBay, from the UK, and is expensive. 
 
