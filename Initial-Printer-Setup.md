@@ -12,7 +12,7 @@ I got my MOD-t working by referencing a couple of different reddit posts. Here's
 * Heated bed: NO
 * Bed center is 0,0,0 (RoStock): YES
 5. Then press Finish
-6. Now go to File > Open profile... and select the Cura_Profile_Backup_4.ini to load a base working profile, which you can then customize to your needs.
+6. Now go to File > Open profile... and select the Cura_Profile_Backup_5.ini to load a base working profile, which you can then customize to your needs.
 7. Click on the Start/End-GCode tab and verify that the GCode present is the same as shown in start_gcode.txt for start.code and end_gcode.txt for end.code. If not, overwrite it with the content of the associated files.
 
 That will get you all set up to load .STL files into Cura to save .GCODE files, which you send to your MOD-t using [MOD-t Printer Utility](https://github.com/mattcrichards/modthotend/blob/main/newmatter_modt_win_v1.4.0.exe) ([source](https://github.com/tripflex/MOD-t)). 
