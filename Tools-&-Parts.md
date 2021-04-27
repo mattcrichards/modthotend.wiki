@@ -8,6 +8,7 @@ Tools
 5. [Heat Gun](https://www.amazon.com/gp/product/B086WF5K89/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)
 6. [Rotary Tool](https://www.amazon.com/gp/product/B07FSBY9GV/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)
 7. [Calipers](https://www.amazon.com/gp/product/B000GSLKIW/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)
+8. [Wire strippers](https://www.amazon.com/gp/product/B00FZPHMUG/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)
 
 Parts
 -----
