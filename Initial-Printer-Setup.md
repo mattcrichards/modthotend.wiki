@@ -1,7 +1,7 @@
 I got my MOD-t working by referencing a couple of different reddit posts. Here's what worked for me on Win10 64bit.
 
 1. Assemble the printer, plug it in via USB and power it on
-2. Download the [slicer settings](https://github.com/mattcrichards/modthotend/blob/main/New_Matter_MOD-t_Cura_and_Slic3r_settings.zip)
+2. Download the [slicer settings](https://github.com/mattcrichards/modthotend/blob/main/cura-modt-2021-04-28.ini)
 3. Install [Cura 15.04.06](https://github.com/mattcrichards/modthotend/blob/main/Ultimaker_Cura-15.04.06.exe) ([source](https://community.ultimaker.com/topic/29229-legacy-cura-version-150406/)). 
 4. Open Cura. The "add new machine wizard" should open (if it does not, go to Machine -> Add new machine...). Press Next, select other and press Next, select Custom, press Next and insert these parameters:
 * Machine name: MOD-t
@@ -12,7 +12,7 @@ I got my MOD-t working by referencing a couple of different reddit posts. Here's
 * Heated bed: NO
 * Bed center is 0,0,0 (RoStock): YES
 5. Then press Finish
-6. Now go to File > Open profile... and select the Cura_Profile_Backup_5.ini to load a base working profile, which you can then customize to your needs.
+6. Now go to File > Open profile... and select the file you saved in step 2 to load a base working profile, which you can then customize to your needs.
 7. Click on the Start/End-GCode tab and verify that the GCode present is the same as shown in start_gcode.txt for start.code and end_gcode.txt for end.code. If not, overwrite it with the content of the associated files.
 
 That will get you all set up to load .STL files into Cura to save .GCODE files, which you send to your MOD-t using [MOD-t Printer Utility](https://github.com/mattcrichards/modthotend/blob/main/MOD-t-FINAL-DISABLES-WIFI.exe) ([source](https://github.com/tripflex/MOD-t)). 
