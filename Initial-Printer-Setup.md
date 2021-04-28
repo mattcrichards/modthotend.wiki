@@ -16,8 +16,11 @@ I got my MOD-t working by referencing a couple of different reddit posts. Here's
 7. Click on the Start/End-GCode tab and verify that the GCode present is the same as shown in start_gcode.txt for start.code and end_gcode.txt for end.code. If not, overwrite it with the content of the associated files.
 
 `G90
+
 G1 F300 Z1
+
 G1 F1200 X77 Y15
+
 G1 F300 Z0.315
 G92 E0
 G1 F2520 X77 Y-35 E4
