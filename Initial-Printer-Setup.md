@@ -15,7 +15,7 @@ I got my MOD-t working by referencing a couple of different reddit posts. Here's
 6. Now go to File > Open profile... and select the file you saved in step 2 to load a base working profile, which you can then customize to your needs.
 7. Click on the Start/End-GCode tab and verify that the GCode present is the same as shown below. If not, overwrite it with the content of the associated files.
 
-Start GCode
+Start GCode:
 > G90  
 > G1 F300 Z1  
 > G1 F1200 X77 Y15  
@@ -34,7 +34,7 @@ Start GCode
 > G1 X0 Y0 F5000  
 > G92 E0
 
-End GCode
+End GCode:
 > G92 E0  
 > G1 F360 E-2  
 > G1 F300 Z128  
