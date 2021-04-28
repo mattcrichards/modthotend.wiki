@@ -15,14 +15,13 @@ I got my MOD-t working by referencing a couple of different reddit posts. Here's
 6. Now go to File > Open profile... and select the Cura_Profile_Backup_5.ini to load a base working profile, which you can then customize to your needs.
 7. Click on the Start/End-GCode tab and verify that the GCode present is the same as shown in start_gcode.txt for start.code and end_gcode.txt for end.code. If not, overwrite it with the content of the associated files.
 
-That will get you all set up to load .STL files into Cura to save .GCODE files, which you send to your MOD-t using [MOD-t Printer Utility](https://github.com/mattcrichards/modthotend/blob/main/newmatter_modt_win_v1.4.0.exe) ([source](https://github.com/tripflex/MOD-t)). 
+That will get you all set up to load .STL files into Cura to save .GCODE files, which you send to your MOD-t using [MOD-t Printer Utility](https://github.com/mattcrichards/modthotend/blob/main/MOD-t-FINAL-DISABLES-WIFI.exe) ([source](https://github.com/tripflex/MOD-t)). 
 
 Three notes:
 
-1. It has been reported that newer versions of the MOD-t Printer Utility application will disable wifi on the device. I downloaded "newmatter_modt_win_v1.4.0.exe" so as to avoid this.
-2. During the installation process the MOD-t Printer Utility will attempt to connect to New Matter to download firmware. This will fail. I closed the installer at this time and found that the application was installed and working correctly.
-3. On its initial run the application could not find the printer. A reboot of my PC resolved this.
-4. Cura will ask you if you want to update every time you launch it. Don't update Cura, as newer versions are said not to work with the MOD-t. You can disable the update prompt in the application's preferences. 
+1. This version of the MOD-t Printer Utility application will disable wifi on the device. This shouldn't be much of an issue, as wifi was used primarily in conjunction with New Matter's online services. As long as you are printing over USB, losing wifi shouldn't be an issue. If it is, you can use an older version of MOD-t's Printer Utility, but print quality may suffer. 
+2. On its initial run the application could not find the printer. A reboot of my PC resolved this.
+3. Cura will ask you if you want to update every time you launch it. Don't update Cura, as newer versions are said not to work with the MOD-t. You can disable the update prompt in the application's preferences. 
 
 To create a .GCODE file:
 
