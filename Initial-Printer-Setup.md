@@ -48,6 +48,7 @@ Three notes:
 1. This version of the MOD-t Printer Utility application will disable wifi on the device. This shouldn't be much of an issue, as wifi was used primarily in conjunction with New Matter's online services. As long as you are printing over USB, losing wifi shouldn't be an issue. If it is, you can use an older version of MOD-t's Printer Utility, but print quality may suffer. 
 2. On its initial run the application could not find the printer. A reboot of my PC resolved this.
 3. Cura will ask you if you want to update every time you launch it. Don't update Cura, as newer versions are said not to work with the MOD-t. You can disable the update prompt in the application's preferences. 
+4. Do not click the "Optimize" checkbox on the MOD-t Printer Utility. It is believed to negatively impact your slicer settings and degrade print quality. 
 
 To create a .GCODE file:
 
