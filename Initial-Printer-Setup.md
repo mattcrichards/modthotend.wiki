@@ -41,7 +41,7 @@ End GCode
 > G1 F3000 X0 Y40  
 > M104 S0
 
-That will get you all set up to load .STL files into Cura to save .GCODE files, which you send to your MOD-t using [MOD-t Printer Utility](https://github.com/mattcrichards/modthotend/blob/main/MOD-t-FINAL-DISABLES-WIFI.exe) ([source](https://github.com/tripflex/MOD-t)). 
+That will get you all set up to load .STL files into Cura to save .GCODE files, which you send to your MOD-t using [MOD-t Printer Utility](https://github.com/mattcrichards/modthotend/blob/main/MOD-t-FINAL-DISABLES-WIFI.exe) ([source](https://github.com/tripflex/MOD-t)). After installing the MOD-t Printer Utility, click "Update Firmware" to insure that your printer has the most up-to-date firmware applied.
 
 Three notes:
 
