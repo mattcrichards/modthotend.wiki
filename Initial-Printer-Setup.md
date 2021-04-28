@@ -15,6 +15,7 @@ I got my MOD-t working by referencing a couple of different reddit posts. Here's
 6. Now go to File > Open profile... and select the file you saved in step 2 to load a base working profile, which you can then customize to your needs.
 7. Click on the Start/End-GCode tab and verify that the GCode present is the same as shown in start_gcode.txt for start.code and end_gcode.txt for end.code. If not, overwrite it with the content of the associated files.
 
+start_gcode
 > G90  
 > G1 F300 Z1  
 > G1 F1200 X77 Y15  
@@ -32,6 +33,13 @@ I got my MOD-t working by referencing a couple of different reddit posts. Here's
 > G1 F300 Z1  
 > G1 X0 Y0 F5000  
 > G92 E0
+
+end_gcode
+> G92 E0  
+> G1 F360 E-2  
+> G1 F300 Z128  
+> G1 F3000 X0 Y40  
+> M104 S0
 
 That will get you all set up to load .STL files into Cura to save .GCODE files, which you send to your MOD-t using [MOD-t Printer Utility](https://github.com/mattcrichards/modthotend/blob/main/MOD-t-FINAL-DISABLES-WIFI.exe) ([source](https://github.com/tripflex/MOD-t)). 
 
