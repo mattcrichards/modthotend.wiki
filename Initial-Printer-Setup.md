@@ -13,9 +13,9 @@ I got my MOD-t working by referencing a couple of different reddit posts. Here's
 * Bed center is 0,0,0 (RoStock): YES
 5. Then press Finish
 6. Now go to File > Open profile... and select the file you saved in step 2 to load a base working profile, which you can then customize to your needs.
-7. Click on the Start/End-GCode tab and verify that the GCode present is the same as shown in start_gcode.txt for start.code and end_gcode.txt for end.code. If not, overwrite it with the content of the associated files.
+7. Click on the Start/End-GCode tab and verify that the GCode present is the same as shown below. If not, overwrite it with the content of the associated files.
 
-start_gcode
+Start GCode
 > G90  
 > G1 F300 Z1  
 > G1 F1200 X77 Y15  
@@ -34,7 +34,7 @@ start_gcode
 > G1 X0 Y0 F5000  
 > G92 E0
 
-end_gcode
+End GCode
 > G92 E0  
 > G1 F360 E-2  
 > G1 F300 Z128  
@@ -58,8 +58,6 @@ To create a .GCODE file:
 To print the .GCODE file:
 
 1. Launch MOD-t Printer Utility
-2. Click "Settings"
-3. Click "Advanced Mode"
-4. Click "Print File"
+2. Click "Print GCODE File"
 
 I hope that helps!
