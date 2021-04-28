@@ -15,23 +15,23 @@ I got my MOD-t working by referencing a couple of different reddit posts. Here's
 6. Now go to File > Open profile... and select the file you saved in step 2 to load a base working profile, which you can then customize to your needs.
 7. Click on the Start/End-GCode tab and verify that the GCode present is the same as shown in start_gcode.txt for start.code and end_gcode.txt for end.code. If not, overwrite it with the content of the associated files.
 
-> G90
-> G1 F300 Z1
-> G1 F1200 X77 Y15
-> G1 F300 Z0.315
-> G92 E0
-> G1 F2520 X77 Y-35 E4
-> G1 F2520 X77.5 Y-35 E4.05
-> G1 F2520 X77.5 Y30 E7.4
-> G1 F5000 X77.25 Y30
-> G92 E0
-> G1 F2520 X77.25 Y-35 E4
-> G1 F2520 X77.75 Y-35 E4.05
-> G1 F2520 X77.75 Y30 E7.4
-> G1 F5000 X77 Y0
-> G1 F300 Z1
-> G1 X0 Y0 F5000
-> G92 E0
+G90
+G1 F300 Z1
+G1 F1200 X77 Y15
+G1 F300 Z0.315
+G92 E0
+G1 F2520 X77 Y-35 E4
+G1 F2520 X77.5 Y-35 E4.05
+G1 F2520 X77.5 Y30 E7.4
+G1 F5000 X77.25 Y30
+G92 E0
+G1 F2520 X77.25 Y-35 E4
+G1 F2520 X77.75 Y-35 E4.05
+G1 F2520 X77.75 Y30 E7.4
+G1 F5000 X77 Y0
+G1 F300 Z1
+G1 X0 Y0 F5000
+G92 E0
 
 That will get you all set up to load .STL files into Cura to save .GCODE files, which you send to your MOD-t using [MOD-t Printer Utility](https://github.com/mattcrichards/modthotend/blob/main/MOD-t-FINAL-DISABLES-WIFI.exe) ([source](https://github.com/tripflex/MOD-t)). 
 
