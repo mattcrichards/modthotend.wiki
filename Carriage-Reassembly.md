@@ -8,5 +8,5 @@ A few notes:
 
 3. The new hot end will be taller than the one you replaced. When the MOD-t does its carriage calibration it will recalibrate the z-axis to accommodate this. That being said, I found that placing a piece of plain 18# printer paper, folded to 4 layers, on the bed when it’s calibrating produced a better z-axis calibration. 
 
-4. It was my experience that the temps and retraction settings used with the old hot end won’t be relevant anymore. I needed to adjust temps and retraction to avoid oozing/stringing. I recommend using this profile for Cura as a starting point.  
+4. It was my experience that the temps and retraction settings used with the old hot end won’t be relevant anymore. I needed to adjust temps and retraction to avoid oozing/stringing. I recommend using [this profile for Cura](https://github.com/mattcrichards/modthotend/blob/main/cura-modt-2021-04-28.ini) as a starting point.  
 
