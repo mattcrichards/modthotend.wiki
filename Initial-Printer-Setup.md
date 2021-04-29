@@ -1,7 +1,9 @@
 I got my MOD-t working by referencing a couple of different reddit posts. Here's what worked for me on Win10 64bit.
 
 1. Assemble the printer, plug it in via USB and power it on
-2. Download the [printer profile for the new hot end](https://github.com/mattcrichards/modthotend/blob/main/cura-modt-2021-04-28.ini)
+2. Download the correct printer profile:
+* [Printer profile for the custom hot end described in this project](https://github.com/mattcrichards/modthotend/blob/main/cura-modt-2021-04-28.ini)
+* [Printer profile for the original New Matter hot end](https://github.com/mattcrichards/modthotend/blob/main/Cura_Profile_Backup_5.ini)
 3. Install [Cura 15.04.06](https://github.com/mattcrichards/modthotend/blob/main/Ultimaker_Cura-15.04.06.exe) ([source](https://community.ultimaker.com/topic/29229-legacy-cura-version-150406/)). 
 4. Open Cura. The "add new machine wizard" should open (if it does not, go to Machine -> Add new machine...). Press Next, select other and press Next, select Custom, press Next and insert these parameters:
 * Machine name: MOD-t
