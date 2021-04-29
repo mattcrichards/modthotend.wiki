@@ -43,7 +43,7 @@ End GCode:
 
 That will get you all set up to load .STL files into Cura to save .GCODE files, which you send to your MOD-t using [MOD-t Printer Utility](https://github.com/mattcrichards/modthotend/blob/main/MOD-t-FINAL-DISABLES-WIFI.exe) ([source](https://github.com/tripflex/MOD-t)). After installing the MOD-t Printer Utility, click "Update Firmware" to insure that your printer has the most up-to-date firmware applied.
 
-Three notes:
+Notes:
 
 1. The printer profile supplied in step 2 is tuned to work with your new hot end. Other profiles, including those you may have used previously, may not produce great results. I strongly suggest backing up your existing profile, applying the new profile and then running test prints to see how your new hot end is performing. You can then adjust settings as needed. 
 2. This version of the MOD-t Printer Utility application will disable wifi on the device. This shouldn't be much of an issue, as wifi was used primarily in conjunction with New Matter's online services. As long as you are printing over USB, losing wifi shouldn't be an issue. If it is, you can use an older version of MOD-t's Printer Utility, but print quality may suffer. 
