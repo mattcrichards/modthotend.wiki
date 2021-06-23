@@ -58,7 +58,7 @@ To print the .GCODE file:
 
 Notes:
 
-1. The printer profile supplied in step 2 is tuned to work with your new hot end. Other profiles, including those you may have used previously, may not produce great results. I strongly suggest backing up your existing profile, applying the new profile and then running test prints to see how your new hot end is performing. You can then adjust settings as needed. 
+1. If you've just built the new hot end described in the wiki, the first printer profile supplied in step 2 is tuned to work with your new hot end. Other profiles, including those you may have used previously, may not produce great results. I strongly suggest backing up your existing profile, applying the new profile and then running test prints to see how your new hot end is performing. You can then adjust settings as needed. 
 2. This version of the MOD-t Printer Utility application will disable wifi on the device. This shouldn't be much of an issue, as wifi was used primarily in conjunction with New Matter's online services. As long as you are printing over USB, losing wifi shouldn't be an issue. If it is, you can use an older version of MOD-t's Printer Utility, but print quality may suffer. 
 3. On its initial run the application could not find the printer. A reboot of my PC resolved this.
 4. Cura will ask you if you want to update every time you launch it. Don't update Cura, as newer versions are said not to work with the MOD-t. You can disable the update prompt in the application's preferences. 
