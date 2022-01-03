@@ -8,6 +8,6 @@ To get started, check out the [tools and parts](https://github.com/mattcrichards
 
 Be sure to check out the note about the [thermal fuse](https://github.com/mattcrichards/modthotend/wiki/Thermal-Fuse) and the [plans for how I intend to improve this](https://github.com/mattcrichards/modthotend/wiki/Future-Improvements). 
 
-I strongly recommend that you check out the fantastic overview put together by serialc [here](https://github.com/mattcrichards/modthotend/issues/1). 
+I _**strongly recommend**_ that you check out the fantastic overview put together by serialc [here](https://github.com/mattcrichards/modthotend/issues/1). 
 
 Get in touch here or on [Reddit](https://www.reddit.com/r/newmatter/comments/mjcg5f/modt_hot_end_build/) with any thoughts and/or feedback. I'd love to know what you think and I welcome any ideas for improving this. 
